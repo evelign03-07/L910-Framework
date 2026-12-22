@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Вишнёвый сад",
+    "durationMinutes": 160,
+    "isPremiere": false,
+    "showDate": "2026-12-27T18:00:00Z",
+    "cast": ["Анна Ветрова", "Сергей Лавров", "Ольга Миронова"],
+    "version": 1
+  },
+  {
+    "id": 2,
+    "title": "Ночь перед Рождеством",
+    "durationMinutes": 120,
+    "isPremiere": true,
+    "showDate": "2026-12-24T19:00:00Z",
+    "cast": ["Дмитрий Орлов", "Анна Ветрова"],
+    "version": 1
+  },
+  {
+    "id": 3,
+    "title": "Ревизор",
+    "durationMinutes": 145,
+    "isPremiere": false,
+    "showDate": "2027-01-10T18:30:00Z",
+    "cast": ["Сергей Лавров", "Игорь Белов", "Ольга Миронова", "Дмитрий Орлов"],
+    "version": 1
+  },
+  {
+    "id": 4,
+    "title": "Маленький принц",
+    "durationMinutes": 90,
+    "isPremiere": true,
+    "showDate": "2027-01-18T15:00:00Z",
+    "cast": ["Игорь Белов", "Ольга Миронова"],
+    "version": 1
+  }
+]
