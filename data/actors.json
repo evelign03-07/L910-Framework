@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "fullName": "Анна Ветрова",
+    "experienceYears": 14,
+    "inTroupe": true,
+    "birthDate": "1988-03-14",
+    "roles": ["Раневская", "Параша"],
+    "version": 1
+  },
+  {
+    "id": 2,
+    "fullName": "Сергей Лавров",
+    "experienceYears": 22,
+    "inTroupe": true,
+    "birthDate": "1979-11-02",
+    "roles": ["Лопахин", "Городничий"],
+    "version": 1
+  },
+  {
+    "id": 3,
+    "fullName": "Ольга Миронова",
+    "experienceYears": 9,
+    "inTroupe": true,
+    "birthDate": "1993-07-21",
+    "roles": ["Варя", "Мария Антоновна", "Роза"],
+    "version": 1
+  },
+  {
+    "id": 4,
+    "fullName": "Игорь Белов",
+    "experienceYears": 5,
+    "inTroupe": false,
+    "birthDate": "1997-01-30",
+    "roles": ["Хлестаков", "Лётчик"],
+    "version": 1
+  }
+]
