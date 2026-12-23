@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "fullName": "Иван Петров",
+    "age": 24,
+    "hasSubscription": true,
+    "lastVisit": "2026-12-15",
+    "swimStyles": ["кроль", "брасс"],
+    "version": 1
+  },
+  {
+    "id": 2,
+    "fullName": "Мария Соколова",
+    "age": 19,
+    "hasSubscription": true,
+    "lastVisit": "2026-12-18",
+    "swimStyles": ["баттерфляй", "кроль на спине"],
+    "version": 1
+  },
+  {
+    "id": 3,
+    "fullName": "Алексей Кузнецов",
+    "age": 35,
+    "hasSubscription": false,
+    "lastVisit": "2026-11-30",
+    "swimStyles": ["брасс"],
+    "version": 1
+  },
+  {
+    "id": 4,
+    "fullName": "Елена Новикова",
+    "age": 28,
+    "hasSubscription": true,
+    "lastVisit": "2026-12-20",
+    "swimStyles": ["кроль", "комплексное плавание", "брасс"],
+    "version": 1
+  }
+]
