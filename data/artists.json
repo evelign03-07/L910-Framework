@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Северный ветер",
+    "age": 8,
+    "isActive": true,
+    "debutDate": "2018-04-12",
+    "genres": ["рок", "альтернатива"],
+    "version": 1
+  },
+  {
+    "id": 2,
+    "name": "Синий квартет",
+    "age": 12,
+    "isActive": true,
+    "debutDate": "2014-09-27",
+    "genres": ["джаз", "блюз"],
+    "version": 1
+  },
+  {
+    "id": 3,
+    "name": "Нейтрино",
+    "age": 5,
+    "isActive": true,
+    "debutDate": "2021-02-19",
+    "genres": ["электроника", "хаус", "эмбиент"],
+    "version": 1
+  },
+  {
+    "id": 4,
+    "name": "Тихая гавань",
+    "age": 15,
+    "isActive": false,
+    "debutDate": "2011-06-03",
+    "genres": ["фолк", "акустика"],
+    "version": 1
+  }
+]
