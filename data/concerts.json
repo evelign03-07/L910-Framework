@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Новогодний рок-вечер",
+    "ticketPrice": 45,
+    "soldOut": false,
+    "date": "2026-12-30T19:00:00Z",
+    "artists": ["Северный ветер", "Ночные огни"],
+    "version": 1
+  },
+  {
+    "id": 2,
+    "title": "Джазовый четверг",
+    "ticketPrice": 30,
+    "soldOut": true,
+    "date": "2027-01-14T18:30:00Z",
+    "artists": ["Синий квартет"],
+    "version": 1
+  },
+  {
+    "id": 3,
+    "title": "Электронная ночь",
+    "ticketPrice": 55,
+    "soldOut": false,
+    "date": "2027-02-06T21:00:00Z",
+    "artists": ["Нейтрино", "Аврора DJ", "Кристалл"],
+    "version": 1
+  },
+  {
+    "id": 4,
+    "title": "Акустика при свечах",
+    "ticketPrice": 25,
+    "soldOut": false,
+    "date": "2027-02-14T19:30:00Z",
+    "artists": ["Тихая гавань"],
+    "version": 1
+  }
+]
